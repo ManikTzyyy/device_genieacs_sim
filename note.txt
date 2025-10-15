@@ -1,4 +1,4 @@
-SIM-FTTH-001.csv	ahmadfauzan119
+SIM-FTTH-001.csv	ahmadfauzan119 
 SIM-FTTH-002.csv	rinakartika909
 SIM-FTTH-003.csv	dedipratama532
 SIM-FTTH-004.csv	budisantoso303
@@ -8,3 +8,27 @@ SIM-FTTH-007.csv	lestariwulandari688
 SIM-FTTH-008.csv	intanpermata473
 SIM-FTTH-009.csv	rudikurniawan392
 SIM-FTTH-010.csv	windarahmawati398
+
+
+Redaman
+1, 10
+InternetGatewayDevice.WANDevice.1.X_Huawei_GponInterfaceConfig.RXPower
+
+
+2, 4, 6, 8, 9
+InternetGatewayDevice.WANDevice.1.X_ZTE_GponInterfaceConfig.RXPower
+
+
+3.
+InternetGatewayDevice.WANDevice.1.X_CMCC_GponInterfaceConfig.RXPower
+
+5, 8
+InternetGatewayDevice.WANDevice.1.X_FH_GponInterfaceConfig.RXPower
+InternetGatewayDevice.WANDevice.1.X_FH_GponInterfaceConfig.RXPower
+
+7
+InternetGatewayDevice.WANDevice.1.X_CT-COM_GponInterfaceConfig.RXPower
+
+
+
+
