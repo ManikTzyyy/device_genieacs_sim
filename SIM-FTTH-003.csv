@@ -228,7 +228,7 @@ InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.PreSharedKey,true,false,,
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.PreSharedKey.1,true,false,,
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.PreSharedKey.1.PreSharedKey,false,true,,xsd:string
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.RegulatoryDomain,false,true,IQ,xsd:string
-InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.SSID,false,true,404 WiMAX Not Found,xsd:string
+InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.SSID,false,true,Dedi Corner,xsd:string
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.SSIDAdvertisementEnabled,false,true,true,xsd:boolean
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.Standard,false,true,b/g/n,xsd:string
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.Status,false,false,up,xsd:string
@@ -1008,5 +1008,5 @@ InternetGatewayDevice.X_HUAWEI_SyslogConfig.MinorServerPort,false,true,514,xsd:u
 InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1.Username,false,true,dedipratama532,xsd:string
 InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1.Password,false,true,7KD7sdWDZs,xsd:string
 InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1.ExternalIPAddress,false,true,192.168.1.13,xsd:string
-InternetGatewayDevice.WANDevice.1.X_CMCC_GponInterfaceConfig.RXPower,false,true,-25.1,xsd:string
+InternetGatewayDevice.WANDevice.1.X_CMCC_GponInterfaceConfig.RXPower,false,true,-20.1,xsd:string
 InternetGatewayDevice.WANDevice.1.X_CMCC_GponInterfaceConfig.TransceiverTemperature,false,true,42,xsd:string

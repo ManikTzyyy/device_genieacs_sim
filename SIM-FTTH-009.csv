@@ -228,7 +228,7 @@ InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.PreSharedKey,true,false,,
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.PreSharedKey.1,true,false,,
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.PreSharedKey.1.PreSharedKey,false,true,,xsd:string
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.RegulatoryDomain,false,true,IQ,xsd:string
-InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.SSID,false,true,404 WiMAX Not Found,xsd:string
+InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.SSID,false,true,Rudi Hotspot,xsd:string
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.SSIDAdvertisementEnabled,false,true,true,xsd:boolean
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.Standard,false,true,b/g/n,xsd:string
 InternetGatewayDevice.LANDevice.1.WLANConfiguration.1.Status,false,false,up,xsd:string
@@ -1008,5 +1008,5 @@ InternetGatewayDevice.X_HUAWEI_SyslogConfig.MinorServerPort,false,true,514,xsd:u
 InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1.Username,false,true,rudikurniawan392,xsd:string
 InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1.Password,false,true,BIzLLgmOEz,xsd:string
 InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1.ExternalIPAddress,false,true,192.168.1.19,xsd:string
-InternetGatewayDevice.WANDevice.1.X_ZTE_GponInterfaceConfig.RXPower,false,true,-24.6,xsd:string
+InternetGatewayDevice.WANDevice.1.X_ZTE_GponInterfaceConfig.RXPower,false,true,-19.6,xsd:string
 InternetGatewayDevice.WANDevice.1.X_ZTE_GponInterfaceConfig.TransceiverTemperature,false,true,44,xsd:string
